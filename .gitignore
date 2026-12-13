@@ -5,3 +5,4 @@ SavedBooks/*
 
 *.vscode
 *.html
+uv.lock

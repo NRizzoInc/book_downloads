@@ -4,3 +4,7 @@ unidecode
 weasyprint
 joblib
 PyPDF2
+curl_cffi
+ebooklib
+lxml
+tqdm

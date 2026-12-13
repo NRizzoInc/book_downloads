@@ -1,0 +1,22 @@
+[project]
+name = "book_downloads"
+version = "0.1.0"
+description = "Scripts for downloading books/web novels and converting them to text/PDF"
+requires-python = ">=3.9"
+dependencies = [
+    "beautifulsoup4",
+    "curl_cffi",
+    "ebooklib",
+    "joblib",
+    "lxml",
+    "PyPDF2",
+    "requests",
+    "requests-html",
+    "tqdm",
+    "unidecode",
+    "weasyprint",
+]
+
+# Collection of standalone scripts, not an installable package
+[tool.setuptools]
+py-modules = []
