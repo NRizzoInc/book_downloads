@@ -1,3 +1,7 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
 [project]
 name = "book_downloads"
 version = "0.1.0"
@@ -17,6 +21,11 @@ dependencies = [
     "weasyprint",
 ]
 
-# Collection of standalone scripts, not an installable package
+# `pip install -e .` then run e.g. `bookdl overgeared`. Books are discovered automatically:
+# any top-level folder containing a valid book.json.
+[project.scripts]
+bookdl = "bookdl.cli:main"
+
+# The other folders are standalone scripts; only bookdl is packaged
 [tool.setuptools]
-py-modules = []
+packages = ["bookdl"]

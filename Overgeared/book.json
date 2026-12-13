@@ -1,0 +1,53 @@
+{
+  "name": "Overgeared",
+  "author": "Park Saenal",
+  "language": "en",
+  "chapters": {"first": 1, "last": 2058},
+  "exports": ["txt", "epub"],
+  "workers": 8,
+
+  "volumes": [
+    {"title": "Pagma's Successor", "first": 1},
+    {"title": "The Birth of Overgeared", "first": 105},
+    {"title": "Terrors Among the Desert Dunes", "first": 210},
+    {"title": "A Legend on the Rise", "first": 319},
+    {"title": "Pursuit of Power", "first": 443},
+    {"title": "Endless Strife", "first": 549},
+    {"title": "In the Footsteps of Bygone Legends", "first": 668}
+  ],
+
+  "source": {
+    "type": "template",
+    "name": "novelfull",
+    "url_template": "https://novelfull.com/overgeared/chapter-{n}.html",
+    "parser": {
+      "content_selector": "#chapter-content",
+      "title_selector": "a.chapter-title"
+    },
+    "fallbacks": [
+      {
+        "type": "template",
+        "name": "novelfull-teaser",
+        "url_template": "https://novelfull.com/overgeared/chapter-{n}-teaser.html"
+      }
+    ]
+  },
+
+  "overrides": [
+    {
+      "chapters": [1133, 1733],
+      "source": {
+        "type": "catalog",
+        "name": "webnovel",
+        "catalog_url": "https://m.webnovel.com/book/og._32876165108200605/catalog",
+        "link_selector": "a[href*='/chapter-']",
+        "link_pattern": "/chapter-(\\d+)_\\d+$",
+        "base_url": "https://m.webnovel.com",
+        "parser": {
+          "content_selector": ".cha-words",
+          "paragraph_selector": "p"
+        }
+      }
+    }
+  ]
+}

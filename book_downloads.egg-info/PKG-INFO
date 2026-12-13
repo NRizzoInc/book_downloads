@@ -1,0 +1,16 @@
+Metadata-Version: 2.4
+Name: book_downloads
+Version: 0.1.0
+Summary: Scripts for downloading books/web novels and converting them to text/PDF
+Requires-Python: >=3.9
+Requires-Dist: beautifulsoup4
+Requires-Dist: curl_cffi
+Requires-Dist: ebooklib
+Requires-Dist: joblib
+Requires-Dist: lxml
+Requires-Dist: PyPDF2
+Requires-Dist: requests
+Requires-Dist: requests-html
+Requires-Dist: tqdm
+Requires-Dist: unidecode
+Requires-Dist: weasyprint

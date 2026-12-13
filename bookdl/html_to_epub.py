@@ -2,11 +2,11 @@
     Combines a set of html files (one per chapter) into a single epub.
 
     Use from another script:
-        from html_to_epub import html_files_to_epub
+        from bookdl.html_to_epub import html_files_to_epub
         html_files_to_epub(chapter_paths, "out.epub", title="My Book", author="Me")
 
-    Or from the command line:
-        python html_to_epub.py out.epub --title "My Book" --author "Me" chapters/*.html
+    Or from the command line (run from the repo root):
+        python -m bookdl.html_to_epub out.epub --title "My Book" --author "Me" chapters/*.html
 '''
 import argparse
 import os

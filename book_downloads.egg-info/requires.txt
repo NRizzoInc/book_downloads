@@ -1,0 +1,11 @@
+beautifulsoup4
+curl_cffi
+ebooklib
+joblib
+lxml
+PyPDF2
+requests
+requests-html
+tqdm
+unidecode
+weasyprint
